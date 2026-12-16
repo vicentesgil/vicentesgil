@@ -19,7 +19,7 @@
 |---|---|---|
 | [Afín](https://github.com/equipoafin-collab/remix-of-af-n-find-your-match) | Matchmaking platform with client area and back office | React · TypeScript · Supabase · Stripe |
 | [PlayMus](https://github.com/vicentesgil/playmus) | Social app to organise games of mus, the Spanish card game: create and join matches, friends, ranking and chat (MVP) | Flutter · Dart · Firebase |
-| Bachelor's thesis: phone use and wellbeing | N=1 study with an Empatica EmbracePlus wearable: a reproducible pipeline that separates the effect of phone use from confounders, using data augmentation and Bayesian validation | Python · Bayesian modelling |
+| [Bachelor's thesis: phone use and wellbeing](https://github.com/vicentesgil/tfg-movil-bienestar) | N=1 study with an Empatica EmbracePlus wearable: a reproducible pipeline that separates the effect of phone use from confounders, using data augmentation and Bayesian validation | Python · Bayesian modelling |
 
 ## 🛠️ Tech I work with
 
