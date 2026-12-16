@@ -2,10 +2,8 @@
 
 **Software engineer building products end to end.** I'm part of the tech team at **Aurora** and I'm completing an **MSc in Telecommunications Engineering** at **ICAI (Universidad Pontificia Comillas)**. I like turning a real problem into a working product, from the database to the UI.
 
-- 🚀 Product development at **Aurora**
 - 🧩 Full-stack web apps with **React, TypeScript and Supabase**
 - 📊 Data & ML: Bayesian modelling, predictive analytics, **AWS** data pipelines
-- 📡 Telecom background
 - 📍 Madrid, Spain
 
 ## 🔭 What I'm working on
